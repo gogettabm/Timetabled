@@ -1,16 +1,30 @@
-# React + Vite
+# Timetabled
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Overview
 
-Currently, two official plugins are available:
+Timetabled is a React itinerary planner built with Vite. It displays a weekly calendar grid (Sunday–Saturday, 8am–5pm) where events can be placed in any time slot, each styled with a color and showing a title and location.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Required Features
 
-## React Compiler
+The following **required** functionality is completed:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- [x] Create a `Calendar` component that renders a grid of days and time slots
+- [x] Create an `Event` component rendered as a styled table cell
+- [x] Pass props (`event` title and `color`) to the `Event` component
+- [x] Add multiple events to the calendar across different days and times
 
-## Expanding the ESLint configuration
+## Stretch Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+The following **optional** features are implemented:
+
+- [x] Pass a `location` prop to the `Event` component and display it
+
+## Video Walkthrough
+
+Here's a walkthrough of the implemented features:
+
+![Walkthrough](https://i.imgur.com/fNW1UeZ.gif)
+
+## Notes
+
+Built as part of the CodePath WEB102 course. Practiced React components, props, JSX expressions, and conditional class names for styling.
