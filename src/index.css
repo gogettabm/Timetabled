@@ -1,0 +1,55 @@
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh; 
+}
+
+th {
+  width: 120px;
+  padding-top:25px;
+  padding-bottom:30px;
+}
+
+td {
+  padding: 5px;
+}
+
+.time {
+  height: 40px;
+}
+
+.Event {
+  padding: 8px;
+  border-radius: 6px;
+  text-align: center;
+  vertical-align: middle;
+  color: white;
+  font-weight: 600;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+  transition: transform 0.15s ease;
+}
+
+.Event:hover {
+  transform: scale(1.03);
+  cursor: pointer;
+}
+
+.Event h5 {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+/* Color classes passed as props */
+.pink {
+  background-color: #ff4d8d;
+}
+
+.blue {
+  background-color: #2d9bf0;
+}
+
+.green {
+  background-color: #2ecc71;
+}
